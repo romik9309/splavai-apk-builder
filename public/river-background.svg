@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="water" x1="0" y1="0" x2="0.85" y2="1"><stop stop-color="#174c68"/><stop offset=".42" stop-color="#087d9c"/><stop offset=".72" stop-color="#07516f"/><stop offset="1" stop-color="#092f4c"/></linearGradient>
+ <linearGradient id="light" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c5f3f1" stop-opacity=".32"/><stop offset="1" stop-color="#d5f8f4" stop-opacity="0"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+ <pattern id="ripples" width="250" height="120" patternUnits="userSpaceOnUse">
+  <path d="M-20 34 Q35 12 90 34 T200 34 T310 34 M-30 78 Q20 60 70 78 T170 78 T270 78" fill="none" stroke="#b8f0ed" stroke-opacity=".18" stroke-width="3"/>
+  <path d="M15 102 Q55 91 95 102 M145 13 Q190 1 230 13" fill="none" stroke="#e4ffff" stroke-opacity=".13" stroke-width="2"/>
+ </pattern>
+</defs>
+<rect width="1600" height="1000" fill="url(#water)"/>
+<g filter="url(#blur)" opacity=".6">
+ <path d="M-100 180 Q250 50 520 210 T1080 160 T1700 120 L1700 350 Q1250 410 900 310 T-100 400Z" fill="#2a9aaa"/>
+ <path d="M-100 570 Q250 420 560 590 T1100 560 T1700 500 L1700 760 Q1200 810 850 710 T-100 800Z" fill="#20a9b0"/>
+ <ellipse cx="1250" cy="280" rx="360" ry="90" fill="#8dc8b7" opacity=".35"/>
+</g>
+<path d="M0 260 Q250 180 500 270 T1000 250 T1600 205" fill="none" stroke="url(#light)" stroke-width="90" opacity=".6"/>
+<rect width="1600" height="1000" fill="url(#ripples)"/>
+<g fill="none" stroke-linecap="round">
+ <path d="M-40 430 Q170 370 390 425 T820 420 T1250 405 T1650 390" stroke="#e1ffff" stroke-opacity=".24" stroke-width="7"/>
+ <path d="M-60 490 Q170 445 400 490 T850 485 T1300 470 T1660 450" stroke="#8ee2e1" stroke-opacity=".24" stroke-width="12"/>
+ <path d="M-30 690 Q210 620 440 685 T900 670 T1350 645 T1660 630" stroke="#d7ffff" stroke-opacity=".2" stroke-width="8"/>
+ <path d="M-50 790 Q220 730 470 785 T960 770 T1420 750 T1680 740" stroke="#a6eeee" stroke-opacity=".18" stroke-width="14"/>
+ <path d="M100 900 Q330 850 560 900 T1010 880 T1500 860" stroke="#eaffff" stroke-opacity=".16" stroke-width="5"/>
+</g>
+<g fill="#d8ffff" opacity=".14"><ellipse cx="260" cy="340" rx="100" ry="9"/><ellipse cx="1030" cy="530" rx="150" ry="11"/><ellipse cx="1380" cy="820" rx="120" ry="10"/><ellipse cx="600" cy="960" rx="170" ry="8"/></g>
+</svg>
