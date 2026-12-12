@@ -13,7 +13,38 @@ async function api(path:string,token:string,options:RequestInit={}){const res=aw
 const money=(n:number)=>new Intl.NumberFormat('ru-RU',{style:'currency',currency:'RUB',maximumFractionDigits:0}).format(n);
 const d=(v:string)=>new Date(v).toISOString().slice(0,10);
 const ruPhone=(value:string)=>{const digits=value.replace(/\D/g,'');const local=(digits.startsWith('7')||digits.startsWith('8')?digits.slice(1):digits).slice(0,10);if(!local||local[0]!=='9')return '+7';const a=local.slice(0,3),b=local.slice(3,6),c=local.slice(6,8),d=local.slice(8,10);return '+7'+(a?' ('+a+(a.length===3?')':''):'')+(b?' '+b:'')+(c?'-'+c:'')+(d?'-'+d:'')};
+function useButtonSounds(){
+ useEffect(()=>{
+  let audio:AudioContext|null=null;
+  const play=(event:MouseEvent)=>{
+   const target=event.target;
+   if(!(target instanceof Element))return;
+   const control=target.closest('button,a,[role="button"],.clickable,.stat');
+   if(!control||control instanceof HTMLButtonElement&&control.disabled)return;
+   try{
+    const AudioContextClass=window.AudioContext||(window as any).webkitAudioContext;
+    if(!AudioContextClass)return;
+    audio??=new AudioContextClass();
+    if(audio.state==='suspended')void audio.resume();
+    const oscillator=audio.createOscillator();
+    const gain=audio.createGain();
+    const now=audio.currentTime;
+    oscillator.type='sine';
+    oscillator.frequency.setValueAtTime(1450,now);
+    oscillator.frequency.exponentialRampToValueAtTime(920,now+0.018);
+    gain.gain.setValueAtTime(0.0001,now);
+    gain.gain.exponentialRampToValueAtTime(0.028,now+0.002);
+    gain.gain.exponentialRampToValueAtTime(0.0001,now+0.032);
+    oscillator.connect(gain);gain.connect(audio.destination);
+    oscillator.start(now);oscillator.stop(now+0.034);
+   }catch{/* Audio feedback is optional; never interrupt app actions. */}
+  };
+  document.addEventListener('click',play,true);
+  return()=>{document.removeEventListener('click',play,true);if(audio)void audio.close()};
+ },[]);
+}
 export default function App(){
+ useButtonSounds();
  const [tab,setTab]=useState<Tab>('Главная'),[menu,setMenu]=useState(false),[token,setToken]=useState(()=>localStorage.getItem('splavai:token')||''),[customerToken,setCustomerToken]=useState(()=>localStorage.getItem('splavai:customer-token')||''),[user,setUser]=useState<any>(null);
  const [email,setEmail]=useState(''),[password,setPassword]=useState(''),[touristPhone,setTouristPhone]=useState(''),[touristName,setTouristName]=useState(''),[touristMode,setTouristMode]=useState(false),[error,setError]=useState(''),[busy,setBusy]=useState(false);
  const [savedAccounts,setSavedAccounts]=useState<string[]>(()=>{try{const x=JSON.parse(localStorage.getItem('splavai:saved-accounts')||'[]');return Array.isArray(x)?x.filter((v:any)=>typeof v==='string').slice(0,8):[]}catch{return[]}});
