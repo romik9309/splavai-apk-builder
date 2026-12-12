@@ -462,3 +462,18 @@ input:not([type=checkbox]):not([type=radio]),select,textarea{
 @media(prefers-reduced-motion:reduce){
  .customer-bottom-nav button,.customer-refresh{transition:none}
 }
+
+
+/* Final glass finish: clearer mobile menu, translucent surfaces and rounded controls. */
+header{background:rgba(4,39,57,.62)!important;border-bottom:1px solid rgba(220,247,255,.28)!important;backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%)}
+.sidebar{background:linear-gradient(160deg,rgba(4,35,53,.78),rgba(5,66,86,.72) 58%,rgba(5,91,108,.78))!important;border-right:1px solid rgba(224,249,255,.24);backdrop-filter:blur(24px) saturate(155%);-webkit-backdrop-filter:blur(24px) saturate(155%)}
+.menu-btn{width:44px;height:44px;border:1px solid rgba(228,250,255,.45)!important;border-radius:15px!important;background:rgba(222,248,251,.16)!important;color:#e9fbff!important;box-shadow:0 6px 18px rgba(0,18,30,.2);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.close-menu,.back-btn,.icon-btn{border-radius:14px!important}
+button:not(.avatar):not(.online-dot):not(.sidebar-backdrop){border-radius:16px}
+.primary,.secondary{border-radius:16px!important}
+.panel,.stat,.modal,.welcome,.login-panel,.notice,.empty-raft,.trip-facts,.guest-picker,.calculated{border-radius:21px!important}
+.modal{background:rgba(5,43,61,.96)!important;border:1px solid rgba(225,249,255,.3)!important;color:#f1fbff;backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%)}
+.modal label,.modal h2,.modal h3{color:#edfaff}
+.modal input,.modal select,.modal textarea{background:rgba(2,27,42,.72)!important;color:#f2fbff!important;border:1px solid rgba(220,247,255,.3)!important;border-radius:14px!important}
+.notice{background:rgba(255,207,111,.13)!important;border:1px solid rgba(255,218,154,.32);color:#ffe7b6!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+input:not([type=checkbox]):not([type=radio]),select,textarea{border-radius:14px!important}
