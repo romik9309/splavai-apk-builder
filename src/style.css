@@ -238,3 +238,64 @@ input,select,textarea{color:#173747}
 .customer-portal-footnote{color:#c6dfe6;text-align:center;font-size:12px;padding:8px}
 .customer-portal-message{margin:12px 0}
 @media(max-width:700px){.customer-portal-grid{grid-template-columns:1fr}.customer-trip-card{grid-template-columns:1fr}.customer-portal-header{align-items:flex-start}.customer-bonus-row{grid-template-columns:90px 1fr}.customer-bonus-row small{grid-column:2}}
+
+
+/* Tablet and phone drawer: include landscape tablets and keep the menu independently scrollable. */
+@media(max-width:1200px){
+  .sidebar{
+    position:fixed;
+    inset:0 auto 0 0;
+    width:min( min(86vw, 340px), 100%);
+    height:100vh;
+    height:100dvh;
+    max-height:100vh;
+    max-height:100dvh;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+    padding-top:calc(18px + env(safe-area-inset-top));
+    padding-bottom:0;
+    transform:translateX(-105%);
+    transition:transform .22s ease;
+    touch-action:pan-y;
+    z-index:41;
+  }
+  .sidebar.open{transform:translateX(0);visibility:visible}
+  .sidebar nav{
+    display:flex;
+    flex:1 1 0%;
+    flex-direction:column;
+    min-height:0;
+    height:0;
+    max-height:none;
+    overflow-x:hidden;
+    overflow-y:auto;
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior-y:contain;
+    touch-action:pan-y;
+    padding:0 3px 20px 0;
+  }
+  .side-bottom{
+    flex:0 0 auto;
+    margin-top:8px;
+    padding-bottom:calc(14px + env(safe-area-inset-bottom));
+  }
+  .sidebar-backdrop{
+    position:fixed;
+    inset:0;
+    z-index:40;
+    display:block;
+    border:0;
+    padding:0;
+    margin:0;
+    background:rgba(2,18,29,.58);
+    touch-action:manipulation;
+  }
+  main{margin-left:0}
+  .menu-btn{display:grid;place-items:center}
+  .close-menu{display:block}
+  .content::before{left:0}
+}
+@media(min-width:1201px){
+  .sidebar-backdrop{display:none}
+}
