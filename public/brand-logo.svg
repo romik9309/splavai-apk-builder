@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="СплавАЙ.774">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b5d8b"/><stop offset=".55" stop-color="#087ab0"/><stop offset="1" stop-color="#063f68"/></linearGradient><linearGradient id="snow" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d8f1ff"/></linearGradient></defs>
+<rect width="640" height="320" rx="24" fill="url(#bg)"/>
+<g fill="url(#snow)" stroke="#fff" stroke-width="5" stroke-linejoin="round">
+<path d="M42 142 115 65 150 95 245 15 355 112 402 75 500 153 560 133 614 176 515 167 462 145 405 159 350 135 295 165 232 144 160 174 99 160Z"/>
+<path d="m115 65 20 50 24-20 22 43-43-18-25 31-22-25Z" fill="#0a4774" stroke="none"/>
+<path d="m245 15 33 86 35 34-70-33-35 31 19-59-34 15Z" fill="#0a4774" stroke="none"/>
+<path d="m402 75 20 45 45 25-57-9-26 20 9-43-22 6Z" fill="#0a4774" stroke="none"/>
+</g>
+<g fill="#fff"><path d="M35 169 50 137 65 169Z M42 155 50 119 58 155Z M75 171 92 135 109 171Z M83 153 92 112 101 153Z M535 175 552 137 569 175Z M544 154 552 111 560 154Z"/></g>
+<path d="M44 184 Q320 162 596 184" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+<text x="320" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-style="italic" font-weight="800" font-size="66" fill="#fff" letter-spacing="-2">СплавАЙ.774</text>
+<path d="M104 271 Q320 306 536 271" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+</svg>
