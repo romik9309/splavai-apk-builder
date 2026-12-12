@@ -1,1 +1,17 @@
-{"name":"СплавАЙ | Управление","short_name":"СплавАЙ","start_url":"/","display":"standalone","background_color":"#f8fafc","theme_color":"#082f49","lang":"ru","icons":[]}
+{
+  "name": "СплавАЙ | Управление",
+  "short_name": "СплавАЙ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#053045",
+  "theme_color": "#053045",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
