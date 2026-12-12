@@ -299,3 +299,32 @@ input,select,textarea{color:#173747}
 @media(min-width:1201px){
   .sidebar-backdrop{display:none}
 }
+
+
+/* Единый glass UI: полупрозрачное меню и мягкие скругления */
+.sidebar{
+  background:linear-gradient(160deg,rgba(4,35,53,.84),rgba(5,66,86,.78) 58%,rgba(5,91,108,.82));
+  border-right:1px solid rgba(224,249,255,.22);
+  box-shadow:12px 0 38px rgba(0,20,32,.28);
+  -webkit-backdrop-filter:blur(20px) saturate(145%);
+  backdrop-filter:blur(20px) saturate(145%);
+}
+.nav{border-radius:14px}
+button:not(.avatar):not(.online-dot):not(.sidebar-backdrop){border-radius:14px}
+.primary,.secondary{border-radius:14px;padding:11px 16px}
+.icon-btn,.menu-btn,.close-menu{border-radius:12px}
+.panel,.stat,.modal,.welcome,.login-panel,.add-person-form,.empty-raft,.trip-facts,.guest-picker,.notice,.calculated,.customer-portal .panel{
+  border-radius:20px;
+}
+input:not([type=checkbox]):not([type=radio]),select,textarea{
+  border-radius:12px;
+}
+.status,.pill{border-radius:999px}
+@media(max-width:1200px){
+  .sidebar{
+    background:linear-gradient(160deg,rgba(3,31,48,.88),rgba(5,65,85,.84) 58%,rgba(5,88,106,.87));
+    border-right:1px solid rgba(226,249,255,.28);
+    -webkit-backdrop-filter:blur(22px) saturate(150%);
+    backdrop-filter:blur(22px) saturate(150%);
+  }
+}
