@@ -43,6 +43,8 @@ jobs:
         run: npm run build
       - name: Add Android platform
         run: npx cap add android
+      - name: Generate SplavAI launcher icons
+        run: node generate-android-icons.mjs
       - name: Sync Capacitor
         run: npx cap sync android
       - name: Build debug APK
