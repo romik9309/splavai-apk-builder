@@ -301,3 +301,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(53,214,211,.25);b
 .side-bottom{color:#e0f1f4}
 @media(max-width:900px){.content{padding:20px 16px 42px}.content::before{left:0;top:96px}.welcome{min-height:190px;padding:27px 25px}.stats{gap:12px}.stat{border-radius:20px;padding:17px}.park-switch{width:100%}.park-switch button{flex:1;justify-content:center}}
 @media(max-width:520px){header{height:82px;padding:0 12px}.content{padding:16px 12px 34px}.content::before{top:82px}.welcome{min-height:175px;border-radius:22px;padding:22px}.welcome h2{font-size:27px}.stat{min-height:145px;padding:14px;border-radius:19px}.stat strong{font-size:30px}.stat-top i{width:42px;height:42px}.panel{padding:16px;border-radius:20px}.toolbar h2{font-size:19px}.park-switch button{font-size:12px;padding:11px 8px}}
+
+/* Keep dashboard card captions separated and readable on narrow screens. */
+.stat small{display:block;margin-top:8px;line-height:1.55;white-space:normal}
+.stat small+small{margin-top:5px;color:#bde7ed;font-weight:700}
