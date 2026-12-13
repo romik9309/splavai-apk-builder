@@ -1,27 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1200" preserveAspectRatio="xMidYMid slice">
 <defs>
- <linearGradient id="water" x1="0" y1="0" x2="0.85" y2="1"><stop stop-color="#174c68"/><stop offset=".42" stop-color="#087d9c"/><stop offset=".72" stop-color="#07516f"/><stop offset="1" stop-color="#092f4c"/></linearGradient>
- <linearGradient id="light" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c5f3f1" stop-opacity=".32"/><stop offset="1" stop-color="#d5f8f4" stop-opacity="0"/></linearGradient>
- <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
- <pattern id="ripples" width="250" height="120" patternUnits="userSpaceOnUse">
-  <path d="M-20 34 Q35 12 90 34 T200 34 T310 34 M-30 78 Q20 60 70 78 T170 78 T270 78" fill="none" stroke="#b8f0ed" stroke-opacity=".18" stroke-width="3"/>
-  <path d="M15 102 Q55 91 95 102 M145 13 Q190 1 230 13" fill="none" stroke="#e4ffff" stroke-opacity=".13" stroke-width="2"/>
- </pattern>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#65c9e8"/><stop offset=".55" stop-color="#c3e8d8"/><stop offset="1" stop-color="#4b9e9b"/></linearGradient>
+ <linearGradient id="mountain" x2="0" y2="1"><stop stop-color="#477d75"/><stop offset="1" stop-color="#173f4a"/></linearGradient>
+ <linearGradient id="water" x2=".1" y2="1"><stop stop-color="#168eaa"/><stop offset=".45" stop-color="#08718d"/><stop offset="1" stop-color="#063b59"/></linearGradient>
+ <linearGradient id="sunlight" x2="0" y2="1"><stop stop-color="#f8e9a7" stop-opacity=".42"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+ <pattern id="ripples" width="230" height="95" patternUnits="userSpaceOnUse"><path d="M-30 30 Q30 10 90 30 T210 30 M20 72 Q70 56 130 72 T250 72" fill="none" stroke="#d9ffff" stroke-opacity=".2" stroke-width="3"/></pattern>
 </defs>
-<rect width="1600" height="1000" fill="url(#water)"/>
-<g filter="url(#blur)" opacity=".6">
- <path d="M-100 180 Q250 50 520 210 T1080 160 T1700 120 L1700 350 Q1250 410 900 310 T-100 400Z" fill="#2a9aaa"/>
- <path d="M-100 570 Q250 420 560 590 T1100 560 T1700 500 L1700 760 Q1200 810 850 710 T-100 800Z" fill="#20a9b0"/>
- <ellipse cx="1250" cy="280" rx="360" ry="90" fill="#8dc8b7" opacity=".35"/>
-</g>
-<path d="M0 260 Q250 180 500 270 T1000 250 T1600 205" fill="none" stroke="url(#light)" stroke-width="90" opacity=".6"/>
-<rect width="1600" height="1000" fill="url(#ripples)"/>
-<g fill="none" stroke-linecap="round">
- <path d="M-40 430 Q170 370 390 425 T820 420 T1250 405 T1650 390" stroke="#e1ffff" stroke-opacity=".24" stroke-width="7"/>
- <path d="M-60 490 Q170 445 400 490 T850 485 T1300 470 T1660 450" stroke="#8ee2e1" stroke-opacity=".24" stroke-width="12"/>
- <path d="M-30 690 Q210 620 440 685 T900 670 T1350 645 T1660 630" stroke="#d7ffff" stroke-opacity=".2" stroke-width="8"/>
- <path d="M-50 790 Q220 730 470 785 T960 770 T1420 750 T1680 740" stroke="#a6eeee" stroke-opacity=".18" stroke-width="14"/>
- <path d="M100 900 Q330 850 560 900 T1010 880 T1500 860" stroke="#eaffff" stroke-opacity=".16" stroke-width="5"/>
-</g>
-<g fill="#d8ffff" opacity=".14"><ellipse cx="260" cy="340" rx="100" ry="9"/><ellipse cx="1030" cy="530" rx="150" ry="11"/><ellipse cx="1380" cy="820" rx="120" ry="10"/><ellipse cx="600" cy="960" rx="170" ry="8"/></g>
+<rect width="1800" height="1200" fill="url(#sky)"/>
+<circle cx="1330" cy="190" r="145" fill="#fff2bf" opacity=".42" filter="url(#soft)"/>
+<path d="M0 480 190 260 330 390 520 170 760 440 960 205 1190 430 1410 190 1650 410 1800 250V700H0Z" fill="#6d9d8d"/>
+<path d="m0 530 230-220 180 170 260-310 260 330 210-230 250 250 230-270 180 250v300H0Z" fill="url(#mountain)" opacity=".92"/>
+<path d="m420 390 250-220 110 140-90-40-70 55-65-15-65 80ZM1240 400l170-210 160 190-95-45-70 35-60-10Z" fill="#e1f1e7" opacity=".7"/>
+<path d="M0 520 Q250 470 500 520 T1000 510 T1500 500 T1800 480V780H0Z" fill="#286b60"/>
+<g fill="#174c45"><path d="M0 340 80 190l80 150zM110 380 205 180l100 200zM1450 400l100-230 110 230zM1610 390l90-190 100 190z"/></g>
+<g fill="#276b57" opacity=".95"><path d="M0 510 100 300l105 210zM190 520l95-245 115 245zM1300 510l100-245 115 245zM1510 520l105-250 120 250zM1690 520l70-210 85 210z"/></g>
+<path d="M0 620 Q360 560 650 650 T1220 640 T1800 600V1200H0Z" fill="url(#water)"/>
+<path d="M720 620 Q850 570 980 630 T1250 660 Q1430 710 1800 650V1200H250Q480 970 610 820T720 620Z" fill="#16a0b5" opacity=".48"/>
+<path d="M0 720 Q270 660 520 730 T1050 720 T1600 700 T1800 710" fill="none" stroke="#d9ffff" stroke-opacity=".32" stroke-width="13"/>
+<path d="M0 860 Q250 790 500 860 T1000 845 T1500 825 T1800 840" fill="none" stroke="#a5f1ed" stroke-opacity=".28" stroke-width="9"/>
+<path d="M0 1030 Q280 950 560 1020 T1120 1000 T1650 980 T1800 990" fill="none" stroke="#d9ffff" stroke-opacity=".2" stroke-width="12"/>
+<rect width="1800" height="1200" fill="url(#ripples)"/>
+<rect width="1800" height="1200" fill="#022c43" opacity=".27"/>
+<rect y="400" width="1800" height="250" fill="url(#sunlight)"/>
 </svg>
