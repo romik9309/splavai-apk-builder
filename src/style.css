@@ -601,7 +601,7 @@ label,.modal label,.password-form label{color:#e8f7f9}
 .chat-message small{display:block;margin-top:7px;font-size:10px;color:inherit;opacity:.72}
 .chat-message.own small{color:#e4fbff}
 .chat-message.incoming small{color:#426574}
-@media(max-width:700px){
+@media(max-width:1100px){
   .equipment-form .equipment-fields{grid-template-columns:1fr}
   .equipment-form .equipment-fields label{min-width:0}
   .equipment-form .equipment-notes{grid-column:auto}
