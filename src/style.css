@@ -575,3 +575,66 @@ label,.modal label,.password-form label{color:#e8f7f9}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
+
+
+/* Usability fixes from device screenshots: equipment tables and chat contrast */
+.chat-message{
+  align-self:flex-start;max-width:min(85%,560px);min-width:140px;
+  padding:12px 14px;border-radius:16px;
+  border:1px solid rgba(224,250,255,.34);
+  box-shadow:0 6px 16px rgba(0,18,31,.16);
+  overflow-wrap:anywhere;word-break:break-word;
+}
+.chat-message.own{
+  align-self:flex-end;
+  background:linear-gradient(135deg,rgba(9,151,166,.96),rgba(5,105,137,.96));
+  color:#fff;border-bottom-right-radius:5px;
+}
+.chat-message.incoming{
+  align-self:flex-start;
+  background:rgba(231,248,250,.97);
+  color:#123d4d;border-color:rgba(15,92,112,.22);
+  border-bottom-left-radius:5px;
+}
+.chat-message b{display:block;font-size:12px;margin-bottom:5px;color:inherit}
+.chat-message-body{font-size:14px;line-height:1.5;color:inherit;white-space:pre-wrap}
+.chat-message small{display:block;margin-top:7px;font-size:10px;color:inherit;opacity:.72}
+.chat-message.own small{color:#e4fbff}
+.chat-message.incoming small{color:#426574}
+@media(max-width:700px){
+  .equipment-form .equipment-fields{grid-template-columns:1fr}
+  .equipment-form .equipment-fields label{min-width:0}
+  .equipment-form .equipment-notes{grid-column:auto}
+  .equipment-form .primary{width:100%;justify-content:center}
+  .equipment-table{overflow:visible!important;padding:10px!important}
+  .equipment-table table,.equipment-table tbody{display:block;width:100%;min-width:0!important}
+  .equipment-table thead{display:none}
+  .equipment-table tr{
+    display:grid;grid-template-columns:1fr 1fr;gap:0 12px;
+    padding:8px 12px;margin:0 0 10px;
+    border:1px solid rgba(222,249,255,.22);border-radius:15px;
+    background:rgba(5,54,73,.30)
+  }
+  .equipment-table td{
+    display:flex;flex-direction:column;gap:4px;
+    min-width:0;padding:9px 3px!important;
+    white-space:normal;overflow-wrap:anywhere;
+    border:0!important;border-radius:0!important;background:transparent!important;
+    font-size:12px
+  }
+  .equipment-table td:before{
+    color:#a9d5df;font-size:9px;font-weight:800;
+    text-transform:uppercase;letter-spacing:.5px
+  }
+  .equipment-table td:nth-child(1):before{content:"Категория"}
+  .equipment-table td:nth-child(2):before{content:"Количество"}
+  .equipment-table td:nth-child(3):before{content:"Состав"}
+  .equipment-table td:nth-child(4):before{content:"Действия"}
+  .equipment-table td:nth-child(5):before{content:"Заметки"}
+  .equipment-table td:nth-child(6):before{content:"Действия"}
+  .equipment-table td:last-child{grid-column:1/-1;align-items:stretch}
+  .equipment-table td button{white-space:normal;justify-content:center;width:100%}
+  .equipment-table tr:hover td{background:transparent!important}
+  .equipment-table td b{color:#fff!important}
+  .equipment-table td small{color:#c8e2e8}
+}
