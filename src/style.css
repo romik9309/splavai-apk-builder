@@ -638,3 +638,71 @@ label,.modal label,.password-form label{color:#e8f7f9}
   .equipment-table td b{color:#fff!important}
   .equipment-table td small{color:#c8e2e8}
 }
+
+
+/* Final device fixes: dependable sidebar scrolling, landscape actions, chat controls and stronger river glass */
+@media(max-width:900px){
+  .sidebar{height:100dvh!important;max-height:100dvh!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;touch-action:pan-y!important}
+  .sidebar .brand{flex:0 0 auto}
+  .sidebar nav{display:flex!important;flex:1 1 0!important;min-height:0!important;max-height:none!important;overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior-y:contain!important;-webkit-overflow-scrolling:touch!important;touch-action:pan-y!important;padding:0 5px 20px 0!important}
+  .sidebar nav .nav{flex:0 0 auto!important;width:100%;min-height:49px;touch-action:pan-y!important}
+  .sidebar .side-bottom{flex:0 0 auto!important;margin-top:8px!important}
+}
+.raft-delete{display:inline-flex!important;align-items:center;justify-content:center;gap:7px;min-width:96px;min-height:40px;padding:8px 11px!important;border-radius:12px!important;white-space:nowrap}
+.raft-delete span{display:inline!important;font-size:12px;font-weight:800}
+.chat-list-row{display:flex;align-items:stretch;gap:7px;margin:6px 0}
+.chat-select{display:flex;align-items:center;gap:10px;flex:1;min-width:0;padding:11px 12px;border:1px solid rgba(221,248,252,.20);border-radius:14px;background:rgba(3,44,64,.45);color:#effaff;text-align:left;cursor:pointer}
+.chat-select.active{background:linear-gradient(110deg,rgba(13,157,174,.62),rgba(8,93,123,.58));border-color:rgba(170,245,243,.48);box-shadow:inset 3px 0 #ffdc65}
+.chat-select-copy{display:grid;gap:4px;min-width:0}
+.chat-select-copy b{color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chat-select-copy small{color:#c7e5eb;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chat-delete{display:grid;place-items:center;flex:0 0 44px;min-width:44px;border:1px solid rgba(255,180,180,.42);border-radius:13px;background:rgba(113,30,42,.62);color:#ffe2e4;cursor:pointer}
+.chat-delete:hover{background:rgba(166,42,54,.86)}
+.chat-message.own{background:linear-gradient(135deg,#0a9daf,#086b89)!important;color:#fff!important}
+.chat-message.incoming{background:rgba(240,251,252,.98)!important;color:#123d4d!important;border-color:rgba(15,92,112,.25)!important}
+.chat-message.own b,.chat-message.own .chat-message-body,.chat-message.own small{color:#fff!important}
+.chat-message.incoming b,.chat-message.incoming .chat-message-body{color:#123d4d!important}
+.chat-message.incoming small{color:#426574!important}
+.chat-message-body{overflow-wrap:anywhere;word-break:break-word}
+@media(max-width:1100px),(max-height:600px) and (pointer:coarse){
+  .raft-table{overflow:visible!important;padding:12px!important}
+  .raft-table table,.raft-table tbody{display:block!important;width:100%!important;min-width:0!important}
+  .raft-table thead{display:none!important}
+  .raft-table tbody tr{
+    display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+    gap:4px 14px!important;margin:0 0 12px!important;padding:12px!important;
+    border:1px solid rgba(220,248,252,.28)!important;border-radius:17px!important;
+    background:rgba(3,43,62,.42)!important;white-space:normal!important
+  }
+  .raft-table tbody td{
+    display:flex!important;flex-direction:column!important;align-items:flex-start!important;
+    justify-content:center;min-width:0!important;padding:8px 4px!important;
+    white-space:normal!important;overflow-wrap:anywhere!important;
+    border:0!important;border-radius:0!important;background:transparent!important
+  }
+  .raft-table tbody td:before{display:block;color:#a9d5df;font-size:9px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;margin-bottom:4px}
+  .raft-table tbody td:nth-child(1):before{content:"Название"}
+  .raft-table tbody td:nth-child(2):before{content:"Тип / количество"}
+  .raft-table tbody td:nth-child(3):before{content:"Количество"}
+  .raft-table tbody td:nth-child(4):before{content:"Вместимость"}
+  .raft-table tbody td:nth-child(5):before{content:"Статус"}
+  .raft-table tbody td:last-child{grid-column:1/-1;align-items:stretch;border-top:1px solid rgba(222,249,252,.17)!important;margin-top:4px;padding-top:12px!important}
+  .raft-table tbody td:last-child:before{content:"Действия"}
+  .raft-table .raft-delete{width:100%;min-height:44px}
+  .raft-table .raft-delete span{display:inline!important}
+  .raft-table tbody tr:hover td{background:transparent!important}
+  .equipment-table{overflow:visible!important}
+  .equipment-table tbody tr{min-width:0!important}
+}
+@media(orientation:landscape) and (pointer:coarse) and (max-height:600px){
+  .sidebar{width:min(280px,42vw)!important}
+  main{margin-left:0!important}
+  .content{padding:14px 16px 30px!important}
+  header{height:68px!important}
+  .raft-table tbody tr{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  .raft-table tbody td:last-child{grid-column:1/-1}
+}
+/* Make the approved glass treatment visibly translucent over the river landscape. */
+.sidebar{background:rgba(2,30,47,.70)!important;backdrop-filter:blur(24px) saturate(145%)!important;-webkit-backdrop-filter:blur(24px) saturate(145%)!important}
+header{background:rgba(3,37,56,.58)!important;backdrop-filter:blur(22px) saturate(150%)!important;-webkit-backdrop-filter:blur(22px) saturate(150%)!important}
+.stat,.panel{background:linear-gradient(145deg,rgba(5,60,80,.53),rgba(3,39,59,.48))!important;backdrop-filter:blur(15px) saturate(145%)!important;-webkit-backdrop-filter:blur(15px) saturate(145%)!important;border-color:rgba(222,249,255,.48)!important;box-shadow:0 18px 42px rgba(0,23,39,.24)!important}
