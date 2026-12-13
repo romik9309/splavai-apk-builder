@@ -305,3 +305,13 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(53,214,211,.25);b
 /* Keep dashboard card captions separated and readable on narrow screens. */
 .stat small{display:block;margin-top:8px;line-height:1.55;white-space:normal}
 .stat small+small{margin-top:5px;color:#bde7ed;font-weight:700}
+
+
+/* Mobile navigation: make the entire sidebar one reliable touch scroll area. */
+@media(max-width:900px){.sidebar{height:100dvh;max-height:100dvh;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;touch-action:pan-y}.sidebar nav{flex:0 0 auto;max-height:none;overflow:visible;touch-action:pan-y}.side-bottom{flex:0 0 auto}}
+
+/* Keep the scenic background visible behind the translucent river-glass panels. */
+html,body,#root,.app{background:transparent!important}
+body{background-color:#06364d!important}
+.content{position:relative;isolation:isolate}
+.content::before{z-index:-1}
